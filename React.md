@@ -1,2 +1,2 @@
 * Resources
-    * [React](https://github.com/facebook/react)
+    * [React](https://facebook.github.io/react/)
